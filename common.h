@@ -26,7 +26,7 @@ static const float COL_GRAY[3]   = { 0.65f, 0.65f, 0.70f };
 // INTRO=30 s, each scene=120 s, OUTRO=30 s
 static const float INTRO_DUR  =  30000.0f;
 static const float SCENE_DUR  = 120000.0f;
-static const float SCENE5_DUR =   90000.0f;
+static const float SCENE5_DUR = 90000.0f;
 static const float OUTRO_DUR  =  30000.0f;
 
 /* ── Public helpers ─────────────────────────────────────── */

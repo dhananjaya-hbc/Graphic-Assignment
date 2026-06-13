@@ -10,14 +10,15 @@ static bool  g_paused = false;
 
 /* ── Scene durations (ms) ───────────────────────────────── */
 static const float SCENE_DURATION[] = {
-    INTRO_DUR,    // 0
-    SCENE_DUR,    // 1
-    SCENE_DUR,    // 2
-    SCENE_DUR,    // 3
-    SCENE_DUR,    // 4
-    SCENE5_DUR,   // 5
-    OUTRO_DUR,    // 6
+    INTRO_DUR,    // 0  intro   30 s
+    SCENE_DUR,    // 1  scene1 120 s
+    SCENE_DUR,    // 2  scene2 120 s
+    SCENE_DUR,    // 3  scene3 120 s
+    SCENE_DUR,    // 4  scene4 120 s
+    SCENE5_DUR,   // 5  scene5  90 s
+    OUTRO_DUR,    // 6  outro   30 s
 };
+
 static const int NUM_SCENES = 7;   // 0..6
 
 static const char* SCENE_NAMES[] = {
